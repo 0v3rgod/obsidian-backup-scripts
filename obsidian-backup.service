@@ -1,0 +1,10 @@
+[Unit]
+Description=Obsidian Vault Backup (push para celular via Tailscale)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/taylor/.local/bin/obsidian-backup.sh push
+User=taylor
+Environment=HOME=/home/taylor
