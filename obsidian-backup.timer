@@ -1,5 +1,5 @@
 [Unit]
-Description=Backup diário do Obsidian para o celular (03:00)
+Description=Backup diario do vault Obsidian para o Umbrel (03:00)
 
 [Timer]
 OnCalendar=*-*-* 03:00:00

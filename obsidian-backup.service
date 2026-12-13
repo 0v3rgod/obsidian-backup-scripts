@@ -1,10 +1,11 @@
 [Unit]
-Description=Obsidian Vault Backup (push para celular via Tailscale)
+Description=Backup do vault Obsidian (Arch -> Umbrel)
 After=network-online.target
 Wants=network-online.target
 
 [Service]
 Type=oneshot
-ExecStart=/home/taylor/.local/bin/obsidian-backup.sh push
-User=taylor
-Environment=HOME=/home/taylor
+ExecStart=%h/.local/bin/obsidian-backup.sh push
+Environment=HOME=%h
+Nice=10
+IOSchedulingClass=idle
